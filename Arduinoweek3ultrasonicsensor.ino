@@ -1,5 +1,5 @@
 // Arduino Uno + L298N + SN-HC-SR04
-// Drive forward. Stop when the ultrasonic sensor reads 7 cm or less.
+// Drive forward. Stop when the ultrasonic sensor reads 30 cm or less.
 #include <Arduino.h>
 
 const byte IN1 = 12, IN2 = A5, ENA = 11;  // Right motor
