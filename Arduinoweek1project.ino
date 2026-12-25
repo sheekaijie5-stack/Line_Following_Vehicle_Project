@@ -48,7 +48,7 @@ void loop() {
   // Turn on Right Side (Motors 3 & 4)
   digitalWrite(in3, LOW);
   digitalWrite(in4, HIGH);
-  analogWrite(enb, 200);   // Speed for right side
+  analogWrite(enb, 205);   // Speed for right side
 
   // Count for exactly 10 seconds, updating the LCD every 1 second
   for (int i = 1; i <= 10; i++) {
